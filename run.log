@@ -1,0 +1,3 @@
+usage:
+  binary-parser parse <file> [--format text|json] [--tree]
+error: missing command

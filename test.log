@@ -1,0 +1,4 @@
+?   	binary-parser	[no test files]
+ok  	binary-parser/internal/format	(cached)
+ok  	binary-parser/internal/index	(cached)
+?   	binary-parser/internal/tree	[no test files]

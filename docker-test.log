@@ -1,0 +1,4 @@
+?   	binary-parser	[no test files]
+?   	binary-parser/internal/tree	[no test files]
+ok  	binary-parser/internal/format	0.005s
+ok  	binary-parser/internal/index	0.004s
